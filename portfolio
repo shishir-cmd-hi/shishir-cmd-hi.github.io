@@ -1,1 +1,950 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shishir Chalise | BITM Student | Technology Enthusiast">
+<title>Shishir Chalise | Portfolio</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #080f1e;
+    --card: #111d32;
+    --accent: #70e0bd;
+    --white: #f3f6ff;
+    --muted: #a5b2c9;
+    --border: rgba(255,255,255,0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(8,15,30,0.92);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+nav {
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: var(--muted);
+    font-size: 14px;
+    transition: .3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--accent);
+}
+
+.menu-btn {
+    display: none;
+    color: white;
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 20px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    align-items: center;
+    gap: 50px;
+    padding: 70px 0;
+}
+
+.status {
+    display: inline-block;
+    padding: 7px 14px;
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    color: var(--accent);
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 78px);
+    line-height: 1.1;
+    letter-spacing: -4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.hero p {
+    max-width: 600px;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 21px;
+    border-radius: 9px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+.primary {
+    background: var(--accent);
+    color: #071610;
+}
+
+.secondary {
+    border: 1px solid var(--border);
+}
+
+.hero-image {
+    height: 400px;
+    background: linear-gradient(145deg,#253c5e,#111d32);
+    border: 1px solid var(--border);
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.initials {
+    height: 165px;
+    width: 165px;
+    border: 2px solid var(--accent);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--accent);
+    font-size: 55px;
+    font-weight: 800;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 85px 0;
+}
+
+.section-label {
+    color: var(--accent);
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-title {
+    font-size: 38px;
+    margin: 8px 0 30px;
+    letter-spacing: -1px;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 20px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    padding: 27px;
+}
+
+.card p + p {
+    margin-top: 15px;
+}
+
+.details {
+    display: grid;
+    gap: 15px;
+}
+
+.detail {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+}
+
+.detail span:first-child {
+    color: var(--muted);
+}
+
+.detail span:last-child {
+    text-align: right;
+    font-weight: 600;
+}
+
+/* EDUCATION */
+
+.education {
+    border-left: 3px solid var(--accent);
+}
+
+.education h3 {
+    margin-bottom: 5px;
+}
+
+.education .university {
+    color: var(--accent);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 16px;
+}
+
+.skill {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 23px;
+    transition: .3s;
+}
+
+.skill:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
+}
+
+.skill-icon {
+    font-size: 30px;
+    color: var(--accent);
+    margin-bottom: 12px;
+}
+
+.skill p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 8px;
+}
+
+/* PROJECTS */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 18px;
+}
+
+.project {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 25px;
+    transition: .3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.project-tag {
+    color: var(--accent);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.project h3 {
+    margin: 12px 0;
+}
+
+.project p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 17px;
+}
+
+.tags span {
+    background: rgba(255,255,255,.07);
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+}
+
+/* PERSONAL APPROACH */
+
+.values {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+}
+
+.value {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 22px;
+    border-radius: 15px;
+}
+
+.value p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* CONTACT */
+
+.contact-box {
+    background: linear-gradient(130deg,#1a304b,#111d32);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 38px;
+}
+
+.contact-box p {
+    color: var(--muted);
+    max-width: 600px;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid var(--border);
+    padding: 25px 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image {
+        max-width: 450px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:650px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #111d32;
+        padding: 25px 5%;
+        flex-direction: column;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .about-grid,
+    .project-grid,
+    .values {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+}
+
+@media(max-width:420px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detail {
+        flex-direction: column;
+    }
+
+    .detail span:last-child {
+        text-align: left;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+<nav class="container">
+    <a href="#home" class="logo">SHISHIR<span>.</span></a>
+
+    <button class="menu-btn" id="menuBtn"
+    aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="container hero" id="home">
+
+<div>
+    <div class="status">● Student · Always Learning</div>
+
+    <div class="section-label">Welcome to my portfolio</div>
+
+    <h1>Hi, I'm<br>
+    <span>Shishir Chalise.</span></h1>
+
+    <p>
+        A Bachelor of Information Technology Management (BITM)
+        student at Tribhuvan University with a passion for
+        technology, programming and digital innovation.
+
+        I enjoy exploring new technologies, solving problems
+        and developing practical skills through continuous learning.
+    </p>
+
+    <div class="buttons">
+        <a href="#projects" class="btn primary">Explore My Work ↗</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
+    </div>
+
+    <p style="margin-top:25px;font-size:13px;">
+        Galkot-11, Baglung, Nepal
+    </p>
+</div>
+
+<div class="hero-image">
+    <div class="initials">SC</div>
+</div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+
+    <div class="section-label">Get to know me</div>
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-grid">
+
+        <div class="card">
+            <p class="muted">
+                Hello! I'm Shishir Chalise, currently pursuing
+                a Bachelor of Information Technology Management
+                (BITM) at Tribhuvan University.
+            </p>
+
+            <p class="muted">
+                I'm interested in information technology,
+                programming, computer systems and digital tools.
+                I enjoy learning how technology works and how it
+                can be used to solve real-world problems.
+            </p>
+
+            <p class="muted">
+                I have been developing my programming foundation
+                through C language and exploring web development
+                using HTML, CSS and JavaScript.
+            </p>
+
+            <p class="muted">
+                My goal is to continuously improve my technical
+                abilities, gain practical experience and become
+                a skilled professional in the IT field.
+            </p>
+        </div>
+
+        <div class="card details">
+            <div class="detail">
+                <span>Full Name</span>
+                <span>Shishir Chalise</span>
+            </div>
+
+            <div class="detail">
+                <span>Education</span>
+                <span>BITM</span>
+            </div>
+
+            <div class="detail">
+                <span>University</span>
+                <span>Tribhuvan University</span>
+            </div>
+
+            <div class="detail">
+                <span>Location</span>
+                <span>Galkot-11, Baglung</span>
+            </div>
+
+            <div class="detail">
+                <span>Interests</span>
+                <span>IT & Programming</span>
+            </div>
+
+            <div class="detail">
+                <span>Email</span>
+                <span>
+                    <a href="mailto:shishirchalise2065@gmail.com">
+                    Email Me
+                    </a>
+                </span>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+<div class="container">
+
+    <div class="section-label">Academic background</div>
+    <h2 class="section-title">Education</h2>
+
+    <div class="card education">
+        <h3>
+            Bachelor of Information Technology Management (BITM)
+        </h3>
+
+        <div class="university">
+            Tribhuvan University · Currently Studying
+        </div>
+
+        <p class="muted">
+            Studying information technology and management while
+            developing knowledge in programming, computer
+            fundamentals, business concepts and digital technology.
+        </p>
+    </div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<div class="container">
+
+    <div class="section-label">My capabilities</div>
+    <h2 class="section-title">Skills & Interests</h2>
+
+    <div class="skills-grid">
+
+        <div class="skill">
+            <div class="skill-icon">&lt;/&gt;</div>
+            <h3>C Programming</h3>
+            <p>
+                Learning programming fundamentals,
+                conditional statements, loops and logic.
+            </p>
+        </div>
+
+        <div class="skill">
+            <div class="skill-icon">⌘</div>
+            <h3>Information Technology</h3>
+            <p>
+                Exploring computer systems, software
+                and technology concepts.
+            </p>
+        </div>
+
+        <div class="skill">
+            <div class="skill-icon">◈</div>
+            <h3>Web Development</h3>
+            <p>
+                Learning HTML, CSS and JavaScript
+                to create responsive websites.
+            </p>
+        </div>
+
+        <div class="skill">
+            <div class="skill-icon">✦</div>
+            <h3>Digital Tools</h3>
+            <p>
+                Developing confidence with computer
+                applications and digital tools.
+            </p>
+        </div>
+
+        <div class="skill">
+            <div class="skill-icon">◎</div>
+            <h3>Communication</h3>
+            <p>
+                Improving communication and
+                interpersonal skills.
+            </p>
+        </div>
+
+        <div class="skill">
+            <div class="skill-icon">⚡</div>
+            <h3>Problem Solving</h3>
+            <p>
+                Learning to analyse problems
+                and develop logical solutions.
+            </p>
+        </div>
+
+        <div class="skill">
+            <div class="skill-icon">◉</div>
+            <h3>Teamwork</h3>
+            <p>
+                Interested in collaboration,
+                sharing knowledge and ideas.
+            </p>
+        </div>
+
+        <div class="skill">
+            <div class="skill-icon">↗</div>
+            <h3>Continuous Learning</h3>
+            <p>
+                Exploring new technologies
+                and improving every day.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<div class="container">
+
+    <div class="section-label">My work</div>
+    <h2 class="section-title">Projects & Practice</h2>
+
+    <div class="project-grid">
+
+        <div class="project">
+            <div class="project-tag">01 · Web Development</div>
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+                A responsive personal website designed to
+                introduce myself, present my educational
+                background, skills and projects.
+            </p>
+
+            <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-tag">02 · C Programming</div>
+            <h3>Rock Paper Scissors</h3>
+
+            <p>
+                A console-based game developed while practising
+                C programming, conditional statements,
+                user input and basic game logic.
+            </p>
+
+            <div class="tags">
+                <span>C</span>
+                <span>Logic</span>
+                <span>Console</span>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-tag">03 · C Programming</div>
+            <h3>Car Racing Game</h3>
+
+            <p>
+                A beginner-level game project exploring
+                programming structures, game logic
+                and interactive console applications.
+            </p>
+
+            <div class="tags">
+                <span>C</span>
+                <span>Dev-C++</span>
+                <span>Game Logic</span>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-tag">04 · Academic</div>
+            <h3>Academic Coursework</h3>
+
+            <p>
+                Academic exercises and practical learning
+                related to programming, computer fundamentals,
+                mathematics and business management.
+            </p>
+
+            <div class="tags">
+                <span>BITM</span>
+                <span>Coursework</span>
+                <span>Learning</span>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- PERSONAL APPROACH -->
+<section>
+<div class="container">
+
+    <div class="section-label">My mindset</div>
+    <h2 class="section-title">My Approach</h2>
+
+    <div class="values">
+
+        <div class="value">
+            <h3>Continuous Learning</h3>
+            <p>
+                I believe that curiosity and consistent
+                learning are essential for personal growth.
+            </p>
+        </div>
+
+        <div class="value">
+            <h3>Practical Experience</h3>
+            <p>
+                I enjoy applying theoretical knowledge
+                through programming and practical projects.
+            </p>
+        </div>
+
+        <div class="value">
+            <h3>Growth & Collaboration</h3>
+            <p>
+                I value teamwork, communication and
+                learning from different perspectives.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+
+    <div class="contact-box">
+
+        <div class="section-label">Get in touch</div>
+        <h2 class="section-title">Let's Connect.</h2>
+
+        <p>
+            Have an idea, opportunity or just want to connect?
+            I'm always interested in learning, sharing ideas
+            and meeting people with similar interests.
+        </p>
+
+        <div class="contact-links">
+
+            <a class="btn primary"
+               href="mailto:shishirchalise2065@gmail.com">
+               ✉ Send Email
+            </a>
+
+            <a class="btn secondary"
+               href="https://www.instagram.com/shishi_rrrrrr/"
+               target="_blank" rel="noopener noreferrer">
+               ◎ Instagram
+            </a>
+
+        </div>
+
+    </div>
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+
+    <span>
+        © <span id="year"></span> Shishir Chalise.
+        All Rights Reserved.
+    </span>
+
+    <a href="#home" style="color:var(--accent)">
+        Back to Top ↑
+    </a>
+
+</div>
+</footer>
+
+<script>
+
+// Dynamic year
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+// Mobile navigation
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+    const opened = navLinks.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", opened);
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+    });
+});
+
+// Active navigation on scroll
+const sections = document.querySelectorAll("main section[id]");
+
+if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                navLinks.querySelectorAll("a").forEach(link => {
+                    link.classList.toggle(
+                        "active",
+                        link.getAttribute("href") === "#" + entry.target.id
+                    );
+                });
+            }
+        });
+    }, { rootMargin: "-35% 0px -55% 0px" });
+
+    sections.forEach(section => observer.observe(section));
+}
+
+</script>
+
+</body>
+</html>
